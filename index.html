@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Si Khoi Tran (SID: 26227393) | 43030 Professional Practice in Computing Learning Portfolio at the University of Technology Sydney (UTS)."
+  />
+  <title>Si Khoi Tran | Professional Learning Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@600;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#overview">Skip to main content</a>
+
+  <!-- Sticky Navigation (6 Links) -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#overview">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Si Khoi Tran</span>
+          <span class="brand-sub">UTS 43030 · SID 26227393</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a class="nav-link active" href="#overview" data-nav-target="overview">Overview</a></li>
+        <li><a class="nav-link" href="#goal-1" data-nav-target="goal-1">Goal 1</a></li>
+        <li><a class="nav-link" href="#goal-2" data-nav-target="goal-2">Goal 2</a></li>
+        <li><a class="nav-link" href="#goal-3" data-nav-target="goal-3">Goal 3</a></li>
+        <li><a class="nav-link" href="#goal-4" data-nav-target="goal-4">Goal 4</a></li>
+        <li><a class="nav-link" href="#reflection-roadmap" data-nav-target="reflection-roadmap">Reflection &amp; Roadmap</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle light and dark theme"
+          title="Toggle light / dark theme"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page 1: Overview (#overview) -->
+    <section class="hero section" id="overview">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-meta">
+            <span class="pill pill-accent">Assessment 3 Evidence Portfolio</span>
+            <span class="mono-meta">UTS · Spring 2026</span>
+          </div>
+
+          <h1 class="hero-title">Si Khoi Tran | Professional Learning Portfolio</h1>
+          <p class="hero-subtitle mono-text">
+            43030 Professional Practice in Computing | University of Technology Sydney | SID: 26227393
+          </p>
+
+          <blockquote class="pathway-callout">
+            <span class="callout-label">Career Pathway Summary</span>
+            <p>
+              Aspiring cybersecurity practitioner progressing from
+              <strong>Security Analyst</strong> (benchmarked against the BDO Information Security Analyst role)
+              to <strong>Cybersecurity Engineer</strong> (benchmarked against the Alstom Cybersecurity Engineer role),
+              and eventually <strong>System Engineering</strong>, with a focus on protecting personally identifiable
+              information (PII/SPII) and securing AI systems.
+            </p>
+          </blockquote>
+
+          <div class="verification-block">
+            <h2 class="eyebrow">Quick Verification Links</h2>
+            <div class="btn-group">
+              <a
+                class="btn btn-primary"
+                href="https://tryhackme.com/p/itskhoi1234"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="4 17 10 11 4 5" />
+                  <line x1="12" y1="19" x2="20" y2="19" />
+                </svg>
+                <span>TryHackMe Profile</span>
+              </a>
+
+              <a
+                class="btn btn-secondary"
+                href="https://coursera.org/share/5385c292cc71ab2404af9b64ba7f9001"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+                <span>Google Cybersecurity Certificate</span>
+              </a>
+
+              <a
+                class="btn btn-secondary"
+                href="https://cocktail-book-3ner.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                <span>Baseline Vercel App (A1)</span>
+              </a>
+
+              <a
+                class="btn btn-ghost"
+                href="https://github.com/itskhooi/gitfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+                <span>Portfolio GitHub Repo</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SFIA 9 Progress Snapshot -->
+        <div class="snapshot-header">
+          <h2 class="eyebrow">SFIA 9 Progress Snapshot</h2>
+          <span class="snapshot-hint">Select any card to jump to supporting evidence</span>
+        </div>
+
+        <div class="snapshot-grid">
+          <a class="snapshot-card" href="#goal-1">
+            <div class="snapshot-top">
+              <span class="goal-index">Goal 1</span>
+              <span class="badge badge-completed">Completed</span>
+            </div>
+            <h3>Ethics &amp; Indigenous Capability</h3>
+            <p class="sfia-progression">SFIA Level 1 to <strong>Level 2</strong></p>
+          </a>
+
+          <a class="snapshot-card" href="#goal-2">
+            <div class="snapshot-top">
+              <span class="goal-index">Goal 2</span>
+              <span class="badge badge-core">Core Completed</span>
+            </div>
+            <h3>Foundational Cybersecurity</h3>
+            <p class="sfia-progression">SFIA Level 2 to <strong>Consolidated Level 2</strong></p>
+          </a>
+
+          <a class="snapshot-card" href="#goal-3">
+            <div class="snapshot-top">
+              <span class="goal-index">Goal 3</span>
+              <span class="badge badge-core">Core Completed</span>
+            </div>
+            <h3>Software Development Tools</h3>
+            <p class="sfia-progression">SFIA Level 1 to <strong>Level 1-2</strong></p>
+          </a>
+
+          <a class="snapshot-card" href="#goal-4">
+            <div class="snapshot-top">
+              <span class="goal-index">Goal 4</span>
+              <span class="badge badge-partial">Partially Completed</span>
+            </div>
+            <h3>SIEM, EDR, IDS &amp; SOC Tooling</h3>
+            <p class="sfia-progression">SFIA Level 1 to <strong>Level 1-2</strong></p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 2: Goal 1 (#goal-1) -->
+    <section class="section" id="goal-1">
+      <div class="container">
+        <article class="goal-card">
+          <header class="goal-header">
+            <div class="goal-title-wrap">
+              <span class="section-tag mono-text">#goal-1</span>
+              <h2>Goal 1: Ethical Principles &amp; Indigenous Professional Capability</h2>
+            </div>
+            <div class="badge-row">
+              <span class="badge badge-neutral">Required (2 CP)</span>
+              <span class="badge badge-completed">Completed</span>
+              <span class="badge badge-sfia">SFIA L1 -&gt; L2</span>
+            </div>
+          </header>
+
+          <div class="goal-body">
+            <div class="alignment-box">
+              <h3>Original Plan Alignment</h3>
+              <p>
+                Move from general awareness of ethical codes to applying Indigenous Data Sovereignty,
+                Free, Prior and Informed Consent (FPIC), and culturally appropriate escalation in
+                practical IT scenarios.
+              </p>
+            </div>
+
+            <div class="content-block">
+              <h3>Completed Activities</h3>
+              <ul class="check-list">
+                <li>
+                  Completed UTS Canvas modules: <em>Working Ethically in the IT Industry</em> and
+                  <em>Indigenous Professional Capability</em> (all readings and quizzes).
+                </li>
+                <li>
+                  Completed <strong>Assessment 2: An Ethical Dilemma, Write to Your Manager</strong>
+                  (submitted 26 Nov 2026).
+                </li>
+              </ul>
+            </div>
+
+            <!-- Featured Artefact Card: Assessment 2 -->
+            <div class="artefact-card">
+              <div class="artefact-header">
+                <div>
+                  <span class="eyebrow">Featured Artefact</span>
+                  <h3>Assessment 2 Management Escalation Email</h3>
+                </div>
+                <span class="pill pill-accent">Ethical &amp; Legal Escalation</span>
+              </div>
+
+              <div class="artefact-details">
+                <p>
+                  <strong>Scenario:</strong> Evaluated a proposal by a hypothetical stock-library company
+                  (DesignR) to publish AI-generated Indigenous-style imagery with disclaimers and charitable
+                  donations.
+                </p>
+                <p>
+                  <strong>Key Ethical &amp; Legal Frameworks Applied:</strong> Indigenous Cultural and
+                  Intellectual Property (ICIP; Janke, 2021), AIATSIS Code of Ethics (2020), ACS Code of
+                  Professional Ethics (2023), UNDRIP Article 31 (2007), CARE Principles for Indigenous
+                  Data Governance (Carroll et al., 2020), and misleading or deceptive conduct risks under
+                  Schedule 2, Section 18 of the <em>Competition and Consumer Act 2010</em> (Cth).
+                </p>
+              </div>
+
+              <div class="drawer">
+                <button
+                  type="button"
+                  class="drawer-toggle"
+                  aria-expanded="false"
+                  aria-controls="a2-summary-drawer"
+                  data-label-closed="Read Full Summary (Five Proposed Alternatives)"
+                  data-label-open="Hide Full Summary (Five Proposed Alternatives)"
+                >
+                  <span class="drawer-label">Read Full Summary (Five Proposed Alternatives)</span>
+                  <svg class="drawer-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="drawer-panel" id="a2-summary-drawer" hidden>
+                  <div class="drawer-content">
+                    <p class="drawer-intro">
+                      Rather than approving AI-generated Indigenous imagery with post-hoc disclaimers,
+                      the escalation brief recommended five concrete, ICIP-aligned alternatives:
+                    </p>
+                    <ol class="numbered-list">
+                      <li>
+                        Pause the project to consult Indigenous-led bodies (such as the Arts Law Centre
+                        of Australia or the Indigenous Art Code).
+                      </li>
+                      <li>
+                        Partner directly with Indigenous artists under negotiated licensing, attribution,
+                        and fair royalties.
+                      </li>
+                      <li>
+                        Restrict AI generation to non-cultural content.
+                      </li>
+                      <li>
+                        Establish an ICIP protocol with a paid Indigenous advisory group holding right
+                        of refusal and mandatory staff cultural training.
+                      </li>
+                      <li>
+                        Restrict derivative edits on culturally themed imagery and implement a clear
+                        takedown process.
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Visual Evidence (Shared UTS Canvas Grades Record for Goals 1, 2, and 3) -->
+            <div class="content-block" id="canvas-grades-evidence">
+              <h3>Visual Evidence: Shared UTS Canvas Grades Record (Goals 1, 2, and 3)</h3>
+              <div class="evidence-grid evidence-grid-single">
+                <figure class="evidence-card" data-lightbox-item>
+                  <button
+                    type="button"
+                    class="evidence-trigger"
+                    aria-label="Inspect full-resolution screenshot: UTS Canvas Grades record showing verified submission timestamps for all 6 CP core module assessments across Goals 1, 2, and 3"
+                  >
+                    <div class="evidence-media">
+                      <img
+                        src="assets/canvas-grades.png"
+                        alt="UTS Canvas Grades record showing verified submission timestamps for all 6 CP core module assessments across Goals 1, 2, and 3"
+                        loading="lazy"
+                        data-filename="assets/canvas-grades.png"
+                        onerror="this.closest('.evidence-media').classList.add('is-missing')"
+                      />
+                      <div class="evidence-fallback" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                          <circle cx="8.5" cy="8.5" r="1.5" />
+                          <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                        <span class="fallback-title">Canvas Grades Screenshot</span>
+                        <code class="fallback-path">assets/canvas-grades.png</code>
+                        <span class="fallback-note">Drop screenshot into <code>assets/</code> to display</span>
+                      </div>
+                      <span class="zoom-badge" aria-hidden="true">Click to enlarge</span>
+                    </div>
+                  </button>
+                  <figcaption>
+                    Consolidated UTS Canvas Grades record showing verified submission timestamps for
+                    all 6 CP core module assessments across Goals 1, 2, and 3: Assessment 2 (Goal 1),
+                    Cybersecurity Assessments 1, 2, and 3 (Goal 2), and Github Essentials Quiz 1 and
+                    Github Workflow Quiz 2 (Goal 3; marks pending release).
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Page 3: Goal 2 (#goal-2) -->
+    <section class="section" id="goal-2">
+      <div class="container">
+        <article class="goal-card">
+          <header class="goal-header">
+            <div class="goal-title-wrap">
+              <span class="section-tag mono-text">#goal-2</span>
+              <h2>Goal 2: Foundational Skills in Cybersecurity</h2>
+            </div>
+            <div class="badge-row">
+              <span class="badge badge-neutral">Required (2 CP)</span>
+              <span class="badge badge-core">Core Completed</span>
+              <span class="badge badge-sfia">SFIA L2 (Consolidated)</span>
+            </div>
+          </header>
+
+          <div class="goal-body">
+            <div class="alignment-box">
+              <h3>Original Plan Alignment</h3>
+              <p>
+                Consolidate coursework and certification knowledge with hands-on command-line security
+                tooling (including Nmap and Burp Suite) and real-world incident analysis.
+              </p>
+            </div>
+
+            <div class="content-block">
+              <h3>Completed Activities</h3>
+              <ul class="check-list">
+                <li>
+                  Completed UTS <em>Introduction to Cybersecurity</em> Canvas module assessments
+                  (<a class="inline-link" href="#canvas-grades-evidence">verified in shared Canvas Grades record</a>):
+                  <ul class="sub-list">
+                    <li><code>Cybersecurity - Assessment 1: Quiz</code> (submitted 6 Dec 2026)</li>
+                    <li><code>Cybersecurity - Assessment 2: Quiz</code> (submitted 6 Dec 2026)</li>
+                    <li><code>Cybersecurity - Assessment 3: Cybersecurity Incident and Defence Strategies</code> (submitted 14 Dec 2026)</li>
+                  </ul>
+                </li>
+                <li>
+                  Verified <strong>Google Cybersecurity Professional Certificate</strong>
+                  (<a class="inline-link" href="https://coursera.org/share/5385c292cc71ab2404af9b64ba7f9001" target="_blank" rel="noopener noreferrer">view Coursera verification &nearr;</a>).
+                </li>
+                <li>
+                  Completed <strong>13 offensive and foundational TryHackMe rooms</strong> using Kali
+                  Linux CLI via WSL and OpenVPN (~7+ hrs listed room time, plus initial
+                  <em>Linux PrivEsc</em> exploration).
+                </li>
+              </ul>
+            </div>
+
+            <!-- Featured Case Study Card: 2024 Snowflake Breach -->
+            <div class="artefact-card">
+              <div class="artefact-header">
+                <div>
+                  <span class="eyebrow">Featured Case Study</span>
+                  <h3>Cybersecurity Incident and Defence Strategies (2024 Snowflake Breach)</h3>
+                </div>
+                <span class="pill pill-emerald">NIST CSF 2.0 Analysis</span>
+              </div>
+
+              <div class="artefact-details">
+                <p>
+                  <strong>Threat &amp; Incident Analysis:</strong> Analysed how infostealer malware enabled
+                  UNC5537 to breach ~160-165 Snowflake customer environments (including AT&amp;T, Ticketmaster,
+                  and Santander Bank) using stolen contractor credentials from as early as 2020, missing MFA
+                  and IP restrictions, the FROSTBITE reconnaissance tool, and bulk SQL exfiltration via
+                  <code>COPY INTO</code> commands (Mandiant, 2024; Silent Breach, n.d.).
+                </p>
+                <p>
+                  <strong>Community &amp; Cultural Impact:</strong> Evaluated how leaked telecom and identity
+                  records disproportionately affect remote Aboriginal and Torres Strait Islander communities
+                  (targeted scams, costly ID replacement) and undermine Indigenous Data Sovereignty.
+                </p>
+              </div>
+
+              <div class="drawer">
+                <button
+                  type="button"
+                  class="drawer-toggle"
+                  aria-expanded="false"
+                  aria-controls="snowflake-summary-drawer"
+                  data-label-closed="Read Full Summary (Attack & Defence Matrix and NIST CSF 2.0)"
+                  data-label-open="Hide Full Summary (Attack & Defence Matrix and NIST CSF 2.0)"
+                >
+                  <span class="drawer-label">Read Full Summary (Attack &amp; Defence Matrix and NIST CSF 2.0)</span>
+                  <svg class="drawer-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="drawer-panel" id="snowflake-summary-drawer" hidden>
+                  <div class="drawer-content">
+                    <h4 class="drawer-subheading">Attack &amp; Defence Matrix</h4>
+                    <div class="matrix-table-wrap">
+                      <table class="matrix-table">
+                        <thead>
+                          <tr>
+                            <th scope="col">Stage</th>
+                            <th scope="col">Attack Surface</th>
+                            <th scope="col">Proposed Defence</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><strong>Credential theft</strong></td>
+                            <td>Infostealers stole old contractor passwords</td>
+                            <td>Use endpoint detection and rotate passwords.</td>
+                          </tr>
+                          <tr>
+                            <td><strong>Initial access</strong></td>
+                            <td>Accounts had no MFA or IP limits</td>
+                            <td>Turn on default MFA and corporate IP lists.</td>
+                          </tr>
+                          <tr>
+                            <td><strong>Data theft</strong></td>
+                            <td>Data was exported using <code>COPY INTO</code> commands</td>
+                            <td>Limit user access and alert on bulk exports.</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+
+                    <p class="drawer-framework">
+                      <strong>Framework Alignment:</strong> Mapped remediation controls (asset/supplier
+                      inventory, least privilege, passkeys/short-lived tokens, continuous monitoring,
+                      behavioural query alerting) to <strong>NIST CSF 2.0</strong> (<em>Identify</em>,
+                      <em>Protect</em>, and <em>Detect</em>).
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TryHackMe Rooms Grid -->
+            <div class="content-block">
+              <div class="block-heading-row">
+                <h3>TryHackMe Completed Rooms (13 Rooms)</h3>
+                <a
+                  class="inline-link"
+                  href="https://tryhackme.com/p/itskhoi1234"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Verify on TryHackMe &nearr;
+                </a>
+              </div>
+
+              <div class="rooms-columns">
+                <div class="room-group">
+                  <h4 class="room-group-title">Network, Recon &amp; Web Tooling</h4>
+                  <ul class="room-list">
+                    <li class="room-item">
+                      <span class="room-name">Nmap Live Host Discovery</span>
+                      <span class="room-meta">
+                        <span class="diff diff-medium">Medium</span>
+                        <span class="room-time">75 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Burp Suite: Repeater</span>
+                      <span class="room-meta">
+                        <span class="diff diff-info">Info</span>
+                        <span class="room-time">60 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Hydra</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">45 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Metasploit: Introduction</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">30 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">SQL Injection</span>
+                      <span class="room-meta">
+                        <span class="diff diff-medium">Medium</span>
+                        <span class="room-time">30 min</span>
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="room-group">
+                  <h4 class="room-group-title">Core Foundations &amp; Offensive Concepts</h4>
+                  <ul class="room-list">
+                    <li class="room-item">
+                      <span class="room-name">OpenVPN</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">45 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Security Awareness</span>
+                      <span class="room-meta">
+                        <span class="diff diff-info">Info</span>
+                        <span class="room-time">30 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Red Team Fundamentals</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">20 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">The Brochure</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">20 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Offensive Security Intro</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">15 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Linux Fundamentals (Pt1)</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">15 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Search Skills</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">15 min</span>
+                      </span>
+                    </li>
+                    <li class="room-item">
+                      <span class="room-name">Careers in Cyber</span>
+                      <span class="room-meta">
+                        <span class="diff diff-easy">Easy</span>
+                        <span class="room-time">10 min</span>
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Visual Evidence Gallery -->
+            <div class="content-block">
+              <h3>Visual Evidence Gallery</h3>
+              <div class="evidence-grid">
+                <figure class="evidence-card" data-lightbox-item>
+                  <button
+                    type="button"
+                    class="evidence-trigger"
+                    aria-label="Inspect full-resolution screenshot: SSH session to TryHackMe Ubuntu 20.04.6 LTS lab target from Kali Linux on WSL"
+                  >
+                    <div class="evidence-media">
+                      <img
+                        src="assets/wsl-ssh-molly.png"
+                        alt="SSH session to TryHackMe Ubuntu 20.04.6 LTS lab target molly@10.49.185.23 from Kali Linux on WSL using SecLists"
+                        loading="lazy"
+                        data-filename="assets/wsl-ssh-molly.png"
+                        onerror="this.closest('.evidence-media').classList.add('is-missing')"
+                      />
+                      <div class="evidence-fallback" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="4 17 10 11 4 5" />
+                          <line x1="12" y1="19" x2="20" y2="19" />
+                        </svg>
+                        <span class="fallback-title">Terminal Screenshot Placeholder</span>
+                        <code class="fallback-path">assets/wsl-ssh-molly.png</code>
+                        <span class="fallback-note">Add <code>wsl-ssh-molly.png</code> to <code>assets/</code></span>
+                      </div>
+                      <span class="zoom-badge" aria-hidden="true">Click to enlarge</span>
+                    </div>
+                  </button>
+                  <figcaption>
+                    Establishing an SSH session to a TryHackMe Ubuntu 20.04.6 LTS lab target
+                    (<code>molly@10.49.185.23</code>) from Kali Linux on WSL using SecLists.
+                  </figcaption>
+                </figure>
+
+                <figure class="evidence-card" data-lightbox-item>
+                  <button
+                    type="button"
+                    class="evidence-trigger"
+                    aria-label="Inspect full-resolution screenshot: Cracking sha512crypt hash with John the Ripper in WSL and diagnosing Snap confinement path error"
+                  >
+                    <div class="evidence-media">
+                      <img
+                        src="assets/wsl-john-snap-error.png"
+                        alt="Cracking a sha512crypt hash with John the Ripper in WSL and diagnosing a Snap confinement path error"
+                        loading="lazy"
+                        data-filename="assets/wsl-john-snap-error.png"
+                        onerror="this.closest('.evidence-media').classList.add('is-missing')"
+                      />
+                      <div class="evidence-fallback" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="4 17 10 11 4 5" />
+                          <line x1="12" y1="19" x2="20" y2="19" />
+                        </svg>
+                        <span class="fallback-title">Terminal Screenshot Placeholder</span>
+                        <code class="fallback-path">assets/wsl-john-snap-error.png</code>
+                        <span class="fallback-note">Add <code>wsl-john-snap-error.png</code> to <code>assets/</code></span>
+                      </div>
+                      <span class="zoom-badge" aria-hidden="true">Click to enlarge</span>
+                    </div>
+                  </button>
+                  <figcaption>
+                    Cracking a <code>sha512crypt</code> (<code>$6$</code>) hash with John the Ripper
+                    in WSL and diagnosing a Snap confinement path error despite <code>rockyou.txt</code>
+                    being present in SecLists.
+                  </figcaption>
+                </figure>
+
+                <figure class="evidence-card" data-lightbox-item>
+                  <button
+                    type="button"
+                    class="evidence-trigger"
+                    aria-label="Inspect full-resolution screenshot: Public TryHackMe completed rooms verification part 1"
+                  >
+                    <div class="evidence-media">
+                      <img
+                        src="assets/thm-completed-rooms-1.png"
+                        alt="Public TryHackMe completed rooms verification part 1 for itskhoi1234"
+                        loading="lazy"
+                        data-filename="assets/thm-completed-rooms-1.png"
+                        onerror="this.closest('.evidence-media').classList.add('is-missing')"
+                      />
+                      <div class="evidence-fallback" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                          <circle cx="8.5" cy="8.5" r="1.5" />
+                          <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                        <span class="fallback-title">TryHackMe Screenshot (Part 1)</span>
+                        <code class="fallback-path">assets/thm-completed-rooms-1.png</code>
+                        <span class="fallback-note">Drop screenshot into <code>assets/</code> to display</span>
+                      </div>
+                      <span class="zoom-badge" aria-hidden="true">Click to enlarge</span>
+                    </div>
+                  </button>
+                  <figcaption>
+                    Public TryHackMe completed rooms verification, Part 1
+                    (<code>tryhackme.com/p/itskhoi1234</code>).
+                  </figcaption>
+                </figure>
+
+                <figure class="evidence-card" data-lightbox-item>
+                  <button
+                    type="button"
+                    class="evidence-trigger"
+                    aria-label="Inspect full-resolution screenshot: Public TryHackMe completed rooms verification part 2"
+                  >
+                    <div class="evidence-media">
+                      <img
+                        src="assets/thm-completed-rooms-2.png"
+                        alt="Public TryHackMe completed rooms verification part 2 for itskhoi1234"
+                        loading="lazy"
+                        data-filename="assets/thm-completed-rooms-2.png"
+                        onerror="this.closest('.evidence-media').classList.add('is-missing')"
+                      />
+                      <div class="evidence-fallback" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                          <circle cx="8.5" cy="8.5" r="1.5" />
+                          <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                        <span class="fallback-title">TryHackMe Screenshot (Part 2)</span>
+                        <code class="fallback-path">assets/thm-completed-rooms-2.png</code>
+                        <span class="fallback-note">Drop screenshot into <code>assets/</code> to display</span>
+                      </div>
+                      <span class="zoom-badge" aria-hidden="true">Click to enlarge</span>
+                    </div>
+                  </button>
+                  <figcaption>
+                    Public TryHackMe completed rooms verification, Part 2
+                    (<code>tryhackme.com/p/itskhoi1234</code>).
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Page 4: Goal 3 (#goal-3) -->
+    <section class="section" id="goal-3">
+      <div class="container">
+        <article class="goal-card">
+          <header class="goal-header">
+            <div class="goal-title-wrap">
+              <span class="section-tag mono-text">#goal-3</span>
+              <h2>Goal 3: Foundational Skills in Software Development Tools</h2>
+            </div>
+            <div class="badge-row">
+              <span class="badge badge-neutral">Required (2 CP)</span>
+              <span class="badge badge-core">Core Completed</span>
+              <span class="badge badge-sfia">SFIA L1 -&gt; L1-2</span>
+            </div>
+          </header>
+
+          <div class="goal-body">
+            <div class="alignment-box">
+              <h3>Original Plan Alignment</h3>
+              <p>
+                Move beyond pushing an AI-generated baseline app to understanding structured version
+                control (branching, commits, pull requests) and CI/CD deployment workflows.
+              </p>
+            </div>
+
+            <div class="content-block">
+              <h3>Completed Activities</h3>
+              <ul class="check-list">
+                <li>
+                  Completed UTS <em>Software Development Tools</em> Canvas module assessments
+                  (<a class="inline-link" href="#canvas-grades-evidence">verified in shared Canvas Grades record</a>):
+                  <ul class="sub-list">
+                    <li><code>Github Essentials | Quiz 1</code> (submitted 11 Dec 2026)</li>
+                    <li><code>Github Workflow | Quiz 2</code> (submitted 11 Dec 2026)</li>
+                  </ul>
+                </li>
+                <li>
+                  Applied structured Git workflow (feature branches, pull requests, and automated
+                  <strong>GitHub Actions</strong> deployment to GitHub Pages) to build and publish
+                  this portfolio.
+                </li>
+                <li>
+                  Reinforced original-codebase development concurrently in
+                  <em>48024 Programming 2</em> (building a multi-component JavaFX question bank application).
+                </li>
+              </ul>
+            </div>
+
+            <div class="scope-note">
+              <div class="scope-note-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="12" y1="8" x2="12" y2="12" />
+                  <line x1="12" y1="16" x2="12.01" y2="16" />
+                </svg>
+                <span>Scope Adjustment Note</span>
+              </div>
+              <p>
+                The originally planned custom SIEM log-dashboard was deferred because it was tightly
+                coupled to Goal 4's local SIEM API and overlapped with peak semester assessments.
+              </p>
+            </div>
+
+            <!-- Visual Evidence + Baseline A1 Card -->
+            <div class="content-block">
+              <h3>Visual Evidence &amp; Baseline Artefact</h3>
+              <div class="evidence-grid evidence-grid-single">
+                <figure class="evidence-card" data-lightbox-item>
+                  <button
+                    type="button"
+                    class="evidence-trigger"
+                    aria-label="Inspect full-resolution screenshot: Passing GitHub Actions CI/CD workflow deploying this portfolio to GitHub Pages"
+                  >
+                    <div class="evidence-media">
+                      <img
+                        src="assets/github-actions-deploy.png"
+                        alt="Passing GitHub Actions CI/CD workflow deploying this portfolio to GitHub Pages"
+                        loading="lazy"
+                        data-filename="assets/github-actions-deploy.png"
+                        onerror="this.closest('.evidence-media').classList.add('is-missing')"
+                      />
+                      <div class="evidence-fallback" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <circle cx="12" cy="12" r="10" />
+                          <polyline points="16 10 11 15 8 12" />
+                        </svg>
+                        <span class="fallback-title">CI/CD Screenshot Placeholder</span>
+                        <code class="fallback-path">assets/github-actions-deploy.png</code>
+                        <span class="fallback-note">Snip after pushing and enabling GitHub Pages Actions</span>
+                      </div>
+                      <span class="zoom-badge" aria-hidden="true">Click to enlarge</span>
+                    </div>
+                  </button>
+                  <figcaption>
+                    Passing GitHub Actions CI/CD workflow deploying this portfolio to GitHub Pages.
+                  </figcaption>
+                </figure>
+              </div>
+
+              <a
+                class="external-card"
+                href="https://cocktail-book-3ner.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div class="external-card-body">
+                  <span class="eyebrow">Assessment 1 Baseline Deployment</span>
+                  <h4>Cocktail Book: Baseline Vercel App (A1)</h4>
+                  <p class="mono-text">https://cocktail-book-3ner.vercel.app/</p>
+                </div>
+                <span class="external-card-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Page 5: Goal 4 (#goal-4) -->
+    <section class="section" id="goal-4">
+      <div class="container">
+        <article class="goal-card">
+          <header class="goal-header">
+            <div class="goal-title-wrap">
+              <span class="section-tag mono-text">#goal-4</span>
+              <h2>Goal 4: SIEM, EDR, IDS &amp; Investigation Tooling</h2>
+            </div>
+            <div class="badge-row">
+              <span class="badge badge-elective">Elective Stretch</span>
+              <span class="badge badge-partial">Partially Completed</span>
+              <span class="badge badge-sfia">SFIA L1 -&gt; L1-2</span>
+            </div>
+          </header>
+
+          <div class="goal-body">
+            <div class="alignment-box">
+              <h3>Original Plan Alignment</h3>
+              <p>
+                Build familiarity with SOC alert triage workflows, endpoint detection concepts, and
+                SIEM querying to align with the BDO Security Analyst and Alstom Cybersecurity Engineer roles.
+              </p>
+            </div>
+
+            <div class="content-block">
+              <h3>Completed Activities (TryHackMe Defensive Rooms)</h3>
+              <div class="defensive-grid">
+                <div class="defensive-card">
+                  <div class="defensive-card-head">
+                    <h4>SOC Fundamentals</h4>
+                    <span class="room-meta">
+                      <span class="diff diff-easy">Easy</span>
+                      <span class="room-time">45 min</span>
+                    </span>
+                  </div>
+                  <p>
+                    Covered Security Operations Centre roles, alert triage workflows, escalation paths,
+                    and log-driven investigation basics.
+                  </p>
+                </div>
+
+                <div class="defensive-card">
+                  <div class="defensive-card-head">
+                    <h4>Introduction to Antivirus</h4>
+                    <span class="room-meta">
+                      <span class="diff diff-easy">Easy</span>
+                      <span class="room-time">90 min</span>
+                    </span>
+                  </div>
+                  <p>
+                    Explored how endpoint antivirus engines use static signatures, heuristics, and
+                    behavioural analysis to detect malicious files, and where evasion occurs.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="scope-note">
+              <div class="scope-note-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="12" y1="8" x2="12" y2="12" />
+                  <line x1="12" y1="16" x2="12.01" y2="16" />
+                </svg>
+                <span>Scope Adjustment Note</span>
+              </div>
+              <p>
+                Deploying a local Splunk Free or Elastic Security home lab was deferred due to
+                overlapping assessments and Kali WSL configuration constraints. It is now
+                <strong>Priority 1</strong> in the <a class="inline-link" href="#roadmap">post-subject roadmap</a>.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Page 6: Critical Reflection & Future Roadmap (#reflection-roadmap) -->
+    <section class="section" id="reflection-roadmap">
+      <div class="container">
+        <div class="combined-panel">
+          <!-- Part A: Critical Reflection (#reflection) -->
+          <div class="sub-section" id="reflection">
+            <div class="section-heading">
+              <span class="section-tag mono-text">#reflection-roadmap · Part A</span>
+              <h2>Critical Reflection</h2>
+              <p class="section-lead">
+                Key lessons drawn from balancing cybersecurity skill development, cross-subject coursework,
+                and realistic lab infrastructure across the semester.
+              </p>
+            </div>
+
+            <div class="reflection-grid">
+              <article class="reflection-card">
+                <span class="reflection-num mono-text">01</span>
+                <h3>Cross-Subject &amp; Cross-Goal Transfer</h3>
+                <p>
+                  <em>41092 Network Fundamentals</em> made <em>Nmap Live Host Discovery</em> intuitive,
+                  <em>31271 Database Fundamentals</em> connected directly to <em>SQL Injection</em> risks,
+                  and the Snowflake case study bridged Goal 1 (Indigenous Data Sovereignty) with Goal 2
+                  (cloud security and NIST CSF 2.0).
+                </p>
+              </article>
+
+              <article class="reflection-card">
+                <span class="reflection-num mono-text">02</span>
+                <h3>Workload &amp; Prioritisation</h3>
+                <p>
+                  Concurrent major assessments in <em>31271 Database Fundamentals</em> (4-part design
+                  project), <em>31250 Introduction to Data Analytics</em> (Tasks 2 and 3), and
+                  <em>48024 Programming 2</em> (JavaFX app) required protecting the 6 CP required UTS
+                  modules first.
+                </p>
+              </article>
+
+              <article class="reflection-card">
+                <span class="reflection-num mono-text">03</span>
+                <h3>Planning Lessons (Over-Scoping &amp; Coupling)</h3>
+                <p>
+                  Budgeting ~175 hours with no buffer and coupling Goal 3's dashboard to Goal 4's SIEM
+                  lab created a single point of failure. Future goals are decoupled and modular.
+                </p>
+              </article>
+
+              <article class="reflection-card">
+                <span class="reflection-num mono-text">04</span>
+                <h3>Environment Constraints</h3>
+                <p>
+                  Running Kali Linux inside WSL introduced networking and Snap sandboxing friction (seen
+                  in the John the Ripper screenshot), motivating a transition to native Linux and
+                  dedicated desktop lab hardware.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <hr class="section-divider" />
+
+          <!-- Part B: Future Professional Development Roadmap (#roadmap) -->
+          <div class="sub-section" id="roadmap">
+            <div class="section-heading">
+              <span class="section-tag mono-text">#roadmap · Part B</span>
+              <h2>Future Professional Development Roadmap</h2>
+              <p class="section-lead">
+                A modular, decoupled 5-step plan (~75 hours total) designed with dedicated Linux lab
+                infrastructure and standalone deliverables.
+              </p>
+            </div>
+
+            <ol class="timeline">
+              <li class="timeline-item timeline-item-prereq">
+                <div class="timeline-marker timeline-marker-prereq" aria-hidden="true">0</div>
+                <div class="timeline-card timeline-card-prereq">
+                  <div class="timeline-header">
+                    <h3>Prerequisite: Linux &amp; Isolated VM Lab Setup</h3>
+                    <span class="timeline-meta timeline-meta-accent mono-text">Dec 2026 to Jan 2027</span>
+                  </div>
+                  <p>
+                    Transition laptop from Windows to native Linux and set up a desktop PC for isolated VMs.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true">1</div>
+                <div class="timeline-card">
+                  <div class="timeline-header">
+                    <h3>Phase 1: SIEM &amp; Detection Engineering</h3>
+                    <span class="timeline-meta mono-text">Months 1-2 | ~20 hrs</span>
+                  </div>
+                  <p>
+                    Complete TryHackMe <em>Introduction to SIEM</em> and <em>Splunk: Exploring SPL</em>,
+                    then deploy a local Splunk Free or Elastic Security lab with 5 custom detection queries.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true">2</div>
+                <div class="timeline-card">
+                  <div class="timeline-header">
+                    <h3>Phase 2: Decoupled Git &amp; CI/CD Engineering</h3>
+                    <span class="timeline-meta mono-text">Months 2-3 | ~15 hrs</span>
+                  </div>
+                  <p>
+                    Apply feature branching, PRs, unit tests, and GitHub Actions CI to a standalone
+                    codebase (decoupled from any SIEM).
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true">3</div>
+                <div class="timeline-card">
+                  <div class="timeline-header">
+                    <h3>Phase 3: Privilege Escalation, Forensics &amp; Vulnerability Scanning</h3>
+                    <span class="timeline-meta mono-text">Months 3-6 | ~25 hrs</span>
+                  </div>
+                  <p>
+                    Finish TryHackMe <em>Linux PrivEsc</em>, complete 2 beginner HackTheBox or CyberDefenders
+                    forensics challenges (Autopsy/Volatility), and run OpenVAS or Nessus Essentials scans.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true">4</div>
+                <div class="timeline-card">
+                  <div class="timeline-header">
+                    <h3>Phase 4: Governance &amp; AI Security Frameworks</h3>
+                    <span class="timeline-meta mono-text">Months 6-9 | ~15 hrs</span>
+                  </div>
+                  <p>
+                    Study NIST CSF 2.0, ISO/IEC 27001 core controls, and OWASP Top 10 for LLM Applications
+                    2026, publishing a comparative governance brief.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-credit">
+        Si Khoi Tran (SID: 26227393) | 43030 Professional Practice in Computing | University of Technology Sydney | December 2026
+      </p>
+      <p class="footer-disclosure">
+        <em>
+          Static portfolio layout scaffolded with AI assistance; all learning evidence, screenshots,
+          reflections, and Git/GitHub Actions deployment workflows were authored and verified by
+          Si Khoi Tran.
+        </em>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Full-Resolution Evidence Lightbox Modal -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-toolbar">
+        <span class="lightbox-filename mono-text" id="lightbox-filename"></span>
+        <button
+          type="button"
+          class="icon-btn lightbox-close"
+          data-lightbox-close
+          aria-label="Close image viewer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+        <div class="lightbox-missing" id="lightbox-missing" hidden>
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+            <circle cx="8.5" cy="8.5" r="1.5" />
+            <polyline points="21 15 16 10 5 21" />
+          </svg>
+          <p class="lightbox-missing-title">Screenshot not yet uploaded</p>
+          <p class="lightbox-missing-desc">
+            Add <code id="lightbox-missing-path"></code> to the repository's <code>assets/</code>
+            directory and reload to view it here at full resolution.
+          </p>
+        </div>
+      </div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
