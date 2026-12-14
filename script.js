@@ -1,6 +1,6 @@
 /* ==========================================================================
    43030 Professional Practice in Computing | Portfolio Interactivity
-   Lightweight Vanilla JS (zero external dependencies)
+   Lightweight Vanilla JS aligned with design-taste-frontend (tasteskill 2.5)
    ========================================================================== */
 
 (function () {
@@ -9,28 +9,44 @@
   const root = document.documentElement;
 
   /* ------------------------------------------------------------------------
+     0. Hero Once-on-Load Entrance
+     ------------------------------------------------------------------------ */
+  if (root.classList.contains("m-enter")) {
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        root.classList.add("m-enter-done");
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      1. Light / Dark Theme Toggle
      ------------------------------------------------------------------------ */
   const themeToggle = document.getElementById("theme-toggle");
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
 
-  function syncThemeButton(theme) {
-    if (!themeToggle) return;
+  function syncThemeUI(theme) {
     const isLight = theme === "light";
-    themeToggle.setAttribute("aria-pressed", String(isLight));
-    themeToggle.setAttribute(
-      "title",
-      isLight ? "Switch to dark theme" : "Switch to light theme"
-    );
+    if (themeToggle) {
+      themeToggle.setAttribute("aria-pressed", String(isLight));
+      themeToggle.setAttribute(
+        "title",
+        isLight ? "Switch to dark theme" : "Switch to light theme"
+      );
+    }
+    if (themeMeta) {
+      themeMeta.setAttribute("content", isLight ? "#ffffff" : "#0f172a");
+    }
   }
 
-  syncThemeButton(root.getAttribute("data-theme") || "dark");
+  syncThemeUI(root.getAttribute("data-theme") || "dark");
 
   if (themeToggle) {
     themeToggle.addEventListener("click", function () {
       const current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
       const next = current === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
-      syncThemeButton(next);
+      syncThemeUI(next);
       try {
         localStorage.setItem("portfolio-theme", next);
       } catch (e) {
@@ -74,7 +90,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Active Navigation Highlight on Scroll
+     3. Active Section Tracking (aria-current="page")
      ------------------------------------------------------------------------ */
   const trackedSections = Array.from(
     document.querySelectorAll("main > section[id]")
@@ -99,9 +115,9 @@
           const activeLink = linkById.get(entry.target.id);
           if (!activeLink) return;
           navLinks.forEach(function (l) {
-            l.classList.remove("active");
+            l.removeAttribute("aria-current");
           });
-          activeLink.classList.add("active");
+          activeLink.setAttribute("aria-current", "page");
         });
       },
       {
@@ -116,7 +132,37 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Expandable / Collapsible Drawers (Assessment 2 & Snowflake Case Study)
+     4. Capability Diagram Pulse Pause Control (motion.md)
+     ------------------------------------------------------------------------ */
+  const diagramPanel = document.querySelector("[data-diagram-panel]");
+  const diagramPauseBtn = document.getElementById("diagram-pause");
+  let userPausedDiagram = false;
+
+  if (diagramPanel && diagramPauseBtn) {
+    diagramPauseBtn.addEventListener("click", function () {
+      userPausedDiagram = !userPausedDiagram;
+      diagramPanel.classList.toggle("is-paused", userPausedDiagram);
+      diagramPauseBtn.setAttribute("aria-pressed", String(userPausedDiagram));
+      diagramPauseBtn.setAttribute(
+        "aria-label",
+        userPausedDiagram
+          ? "Resume diagram pulse animation"
+          : "Pause diagram pulse animation"
+      );
+      diagramPauseBtn.setAttribute(
+        "title",
+        userPausedDiagram ? "Resume animation" : "Pause animation"
+      );
+    });
+
+    document.addEventListener("visibilitychange", function () {
+      if (userPausedDiagram) return;
+      diagramPanel.classList.toggle("is-paused", document.hidden);
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     5. Expandable / Collapsible Drawers (Assessment 2 & Snowflake Case Study)
      ------------------------------------------------------------------------ */
   const drawerToggles = Array.from(document.querySelectorAll(".drawer-toggle"));
 
@@ -145,7 +191,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     5. Image Fallback Detection (Graceful Placeholder Rendering)
+     6. Image Fallback Detection (Graceful Placeholder Rendering)
      ------------------------------------------------------------------------ */
   const evidenceImages = Array.from(
     document.querySelectorAll(".evidence-media img")
@@ -180,7 +226,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     6. Evidence Screenshot Lightbox Modal
+     7. Evidence Screenshot Lightbox Modal
      ------------------------------------------------------------------------ */
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
@@ -198,7 +244,7 @@
     if (!lightbox || !lightboxImg || !lightboxCaption) return;
     const img = card.querySelector("img");
     const media = card.querySelector(".evidence-media");
-    const figcaption = card.querySelector("figcaption");
+    const captionEl = card.querySelector(".evidence-caption") || card.querySelector("figcaption");
     if (!img || !media) return;
 
     evaluateImageState(img);
@@ -210,7 +256,7 @@
       lightboxFilename.textContent = filename;
     }
 
-    lightboxCaption.innerHTML = figcaption ? figcaption.innerHTML : img.alt;
+    lightboxCaption.innerHTML = captionEl ? captionEl.innerHTML : img.alt;
 
     if (isMissing) {
       lightboxImg.hidden = true;
